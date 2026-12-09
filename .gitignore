@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.venv/
+venv/
+env/
+
+.ipynb_checkpoints/
+
+# Dataset
+dataset/*.xlsx
+
+# Trained model artifacts
+models/*.pkl
+
+# Generated results
+results/
+
+# Temporary files
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
